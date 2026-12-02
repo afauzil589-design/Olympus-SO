@@ -9,7 +9,7 @@
   - Muhammad Resky (251011090)
   - A. SYAMSUL ALAM (251011042)
   - Muhammad Rhazya (251011082)
-  - Ahmad Fauzil Adhim (251011075)
+  - Ahmad Fauzil Adhim  (251011075)
   - Ratu Felisha Aulia (251011057)
   - Wulan Muliana (251011059)
   - Iqlilah Dini Marhayanti (251011084)
